@@ -1,0 +1,17 @@
+{
+  "name": "llm-voice-realtime-conversational",
+  "displayName": "Low-Latency Real-Time Voice Agent Turn-Taking and Interruption (Xử lý lượt nói và ngắt lời độ trễ thấp cho Voice Agent thời gian thực)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-voice-realtime-conversational",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Low-Latency Real-Time Voice Agent Turn-Taking and Interruption | Xử lý lượt nói và ngắt lời độ trễ thấp cho Voice Agent thời gian thực - Xây dựng voice agent hội thoại độ trễ thấp gồm",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-voice-realtime-conversational (Xử lý lượt nói và ngắt lời độ trễ thấp cho Voice Agent thời gian thực) to my current task",
+    "Validate inputs and checklist for llm-voice-realtime-conversational"
+  ]
+}
